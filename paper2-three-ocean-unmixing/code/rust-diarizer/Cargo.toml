@@ -1,0 +1,10 @@
+[package]
+name = "physeter-dsp"
+version = "0.1.0"
+edition = "2021"
+description = "Standalone six-channel streaming underwater hydrophone click detector and TDOA diarizer for sperm whale acoustics."
+license = "MIT"
+
+[dependencies]
+claxon = "0.4"
+hound = "3.5"

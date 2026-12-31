@@ -1,0 +1,343 @@
+{
+  "runtime_min": 42.05,
+  "manifest_summary": {
+    "n_encounters": 71,
+    "n_sw_encounters": 63,
+    "n_pred_encounters": 8,
+    "n_flac_files_streamed": 4541,
+    "total_audio_gb_streamed": 800.22,
+    "total_ribbon_hours": 74.21
+  },
+  "alphadiarizer_summary": {
+    "total_raw_clicks": 538436,
+    "verified_multich_direct_clicks": 370389,
+    "dual_subarray_bearing_r": 0.9922742111193089,
+    "dual_subarray_median_abs_parallax_deg": 3.087997875865403,
+    "noaa_first_angle_validation": {
+      "n_encounters": 67,
+      "r_direct": -0.2944781078947317,
+      "r_mirror": 0.2944781078947317,
+      "best_abs_r": 0.2944781078947317,
+      "best_median_err_deg": 42.5794687427477
+    },
+    "track_vs_visual_group_size_spearman": 0.7984899541613231,
+    "n_unique_tracks": 1934,
+    "regime_physics": {
+      "HUNT": {
+        "n_clicks": 81704,
+        "median_tilt_db": -0.67,
+        "median_f1_hz": 4785.2,
+        "median_centroid_hz": 11536.5,
+        "median_snr_db": 17.3,
+        "median_ipi_ms": 2.78
+      },
+      "BUZZ": {
+        "n_clicks": 65488,
+        "median_tilt_db": 5.68,
+        "median_f1_hz": 10351.6,
+        "median_centroid_hz": 13818.95,
+        "median_snr_db": 18.93,
+        "median_ipi_ms": 2.64
+      },
+      "CODA": {
+        "n_clicks": 8598,
+        "median_tilt_db": 9.1,
+        "median_f1_hz": 12304.7,
+        "median_centroid_hz": 17429.0,
+        "median_snr_db": 17.2,
+        "median_ipi_ms": 2.48
+      }
+    },
+    "multistatic_hunt_tdma_test": {
+      "n_simultaneous_whale_pairs": 28,
+      "real_coincidence_40ms_frac": 0.05308547714277571,
+      "timeshift_null_40ms_frac": 0.05077132148757975,
+      "delta_real_minus_null": 0.0023141556551959583,
+      "wilcoxon_p": 0.973184622824192
+    }
+  },
+  "world_shocks": {
+    "shock1_ais_ships": {
+      "n_10s_bins_with_ais": 0,
+      "n_encounters_with_ais": 0
+    },
+    "shock2_predators": {
+      "predator_windows_10s_bins": 4906,
+      "predator_windows_med_tonal_db": 13.29,
+      "sw_med_tonal_db": 11.14,
+      "sw_on_predator_day_vs_clean_day": {
+        "n_pred_day_encs": 17,
+        "n_clean_day_encs": 47,
+        "pred_day_silence_frac": 0.21294101241110028,
+        "clean_day_silence_frac": 0.2627482023880203,
+        "pred_day_coda_frac": 0.03932505926649003,
+        "clean_day_coda_frac": 0.0324559667524243,
+        "pred_day_buzz_frac": 0.06791242504532144,
+        "clean_day_buzz_frac": 0.052246190381951316,
+        "pred_day_bearing_std_deg": 2.6037676822833586,
+        "clean_day_bearing_std_deg": 3.6044782570482745
+      },
+      "sw_whistle_spike_top10pct": {
+        "whistle_threshold_db": 14.25,
+        "hi_whistle_coda_frac": 0.05416293643688451,
+        "lo_whistle_coda_frac": 0.032494028662420384,
+        "hi_whistle_buzz_frac": 0.1450313339301701,
+        "lo_whistle_buzz_frac": 0.0475218949044586
+      }
+    }
+  },
+  "unbroken_world_model": {
+    "10s": {
+      "n_samples": 18301,
+      "n_encounters": 62,
+      "buzz_onset": {
+        "base_rate": 0.06065242336484345,
+        "auc_long10m_fwd": 0.9557347470208852,
+        "auc_short30s_fwd": 0.9437545625434637,
+        "long_context_lift": 0.011980184477421552,
+        "auc_long10m_bwd": 0.9529389914282631,
+        "arrow_of_time_delta_fb": 0.002795755592622129
+      },
+      "coda_onset": {
+        "base_rate": 0.03464291568766734,
+        "auc_long10m_fwd": 0.7733453573907332,
+        "auc_short30s_fwd": 0.7607912522571891,
+        "long_context_lift": 0.012554105133544047,
+        "auc_long10m_bwd": 0.7823799015447293,
+        "arrow_of_time_delta_fb": -0.009034544153996071
+      },
+      "silence_regime": {
+        "base_rate": 0.2463253374132561,
+        "auc_long10m_fwd": 0.8760971899059431,
+        "auc_short30s_fwd": 0.8607104210557535,
+        "long_context_lift": 0.015386768850189636,
+        "auc_long10m_bwd": 0.872676947312309,
+        "arrow_of_time_delta_fb": 0.0034202425936340486
+      }
+    },
+    "1min": {
+      "n_samples": 17971,
+      "n_encounters": 61,
+      "buzz_onset": {
+        "base_rate": 0.13082187969506426,
+        "auc_long10m_fwd": 0.9090469988252472,
+        "auc_short30s_fwd": 0.8846891643352245,
+        "long_context_lift": 0.02435783449002271,
+        "auc_long10m_bwd": 0.9091174111014128,
+        "arrow_of_time_delta_fb": -7.041227616555457e-05
+      },
+      "coda_onset": {
+        "base_rate": 0.14929608814200657,
+        "auc_long10m_fwd": 0.737170929898953,
+        "auc_short30s_fwd": 0.6982753715322536,
+        "long_context_lift": 0.038895558366699445,
+        "auc_long10m_bwd": 0.7420510310635127,
+        "arrow_of_time_delta_fb": -0.004880101164559614
+      },
+      "silence_regime": {
+        "base_rate": 0.2602526292359913,
+        "auc_long10m_fwd": 0.8922615574186313,
+        "auc_short30s_fwd": 0.8644416921515647,
+        "long_context_lift": 0.02781986526706659,
+        "auc_long10m_bwd": 0.8866760461610699,
+        "arrow_of_time_delta_fb": 0.00558551125756146
+      }
+    },
+    "5min": {
+      "n_samples": 16411,
+      "n_encounters": 61,
+      "buzz_onset": {
+        "base_rate": 0.26031320455791845,
+        "auc_long10m_fwd": 0.8709516221742347,
+        "auc_short30s_fwd": 0.8117584626793326,
+        "long_context_lift": 0.059193159494902114,
+        "auc_long10m_bwd": 0.8614722029482068,
+        "arrow_of_time_delta_fb": 0.009479419226027908
+      },
+      "coda_onset": {
+        "base_rate": 0.42946803972944975,
+        "auc_long10m_fwd": 0.7380643894635379,
+        "auc_short30s_fwd": 0.6769059856320971,
+        "long_context_lift": 0.06115840383144078,
+        "auc_long10m_bwd": 0.7423313535048379,
+        "arrow_of_time_delta_fb": -0.004266964041300003
+      },
+      "silence_regime": {
+        "base_rate": 0.19109134117360307,
+        "auc_long10m_fwd": 0.9034416315961412,
+        "auc_short30s_fwd": 0.8765571913793766,
+        "long_context_lift": 0.026884440216764616,
+        "auc_long10m_bwd": 0.880075048471998,
+        "arrow_of_time_delta_fb": 0.023366583124143192
+      }
+    },
+    "15min": {
+      "n_samples": 12928,
+      "n_encounters": 49,
+      "buzz_onset": {
+        "base_rate": 0.4282178217821782,
+        "auc_long10m_fwd": 0.7950149664807135,
+        "auc_short30s_fwd": 0.7351357134255436,
+        "long_context_lift": 0.059879253055169834,
+        "auc_long10m_bwd": 0.8060680577093748,
+        "arrow_of_time_delta_fb": -0.011053091228661382
+      },
+      "coda_onset": {
+        "base_rate": 0.658802599009901,
+        "auc_long10m_fwd": 0.711496739275127,
+        "auc_short30s_fwd": 0.6427627495352688,
+        "long_context_lift": 0.06873398973985823,
+        "auc_long10m_bwd": 0.7211271166709832,
+        "arrow_of_time_delta_fb": -0.009630377395856149
+      },
+      "silence_regime": {
+        "base_rate": 0.15408415841584158,
+        "auc_long10m_fwd": 0.8578826782991513,
+        "auc_short30s_fwd": 0.8507770796059144,
+        "long_context_lift": 0.007105598693236903,
+        "auc_long10m_bwd": 0.8153002325845247,
+        "arrow_of_time_delta_fb": 0.04258244571462666
+      }
+    },
+    "pytorch_gru_5min_horizon": {
+      "n_windows": 6152,
+      "buzz_onset_auc": 0.8176672215024754,
+      "coda_onset_auc": 0.6756564434487033,
+      "silence_regime_auc": 0.9014941992458056
+    }
+  },
+  "top_encounters_by_tracks": [
+    {
+      "encounter_id": "1706_FKW_PKW_81",
+      "enc_type": "FKW_PKW",
+      "n_clicks": 27140,
+      "max_sim_whales": 7,
+      "med_sim_whales": 1.0,
+      "visual_best_n": NaN,
+      "n_hunt": 4477,
+      "n_buzz": 11131,
+      "n_coda": 2365
+    },
+    {
+      "encounter_id": "1706_SW_293",
+      "enc_type": "SW",
+      "n_clicks": 1313,
+      "max_sim_whales": 7,
+      "med_sim_whales": 1.0,
+      "visual_best_n": NaN,
+      "n_hunt": 728,
+      "n_buzz": 0,
+      "n_coda": 31
+    },
+    {
+      "encounter_id": "1706_SW_287",
+      "enc_type": "SW",
+      "n_clicks": 3636,
+      "max_sim_whales": 7,
+      "med_sim_whales": 1.0,
+      "visual_best_n": NaN,
+      "n_hunt": 1706,
+      "n_buzz": 5,
+      "n_coda": 144
+    },
+    {
+      "encounter_id": "1706_SW_53",
+      "enc_type": "SW",
+      "n_clicks": 43918,
+      "max_sim_whales": 6,
+      "med_sim_whales": 2.0,
+      "visual_best_n": 32.3,
+      "n_hunt": 8788,
+      "n_buzz": 4011,
+      "n_coda": 171
+    },
+    {
+      "encounter_id": "1706_FKW_PKW_281",
+      "enc_type": "FKW_PKW",
+      "n_clicks": 17998,
+      "max_sim_whales": 6,
+      "med_sim_whales": 1.0,
+      "visual_best_n": NaN,
+      "n_hunt": 2828,
+      "n_buzz": 7002,
+      "n_coda": 515
+    },
+    {
+      "encounter_id": "1705_SW_266",
+      "enc_type": "SW",
+      "n_clicks": 35439,
+      "max_sim_whales": 5,
+      "med_sim_whales": 1.0,
+      "visual_best_n": 32.4,
+      "n_hunt": 8929,
+      "n_buzz": 2382,
+      "n_coda": 108
+    },
+    {
+      "encounter_id": "1705_FKW_PKW_308",
+      "enc_type": "FKW_PKW",
+      "n_clicks": 29898,
+      "max_sim_whales": 5,
+      "med_sim_whales": 2.0,
+      "visual_best_n": NaN,
+      "n_hunt": 7149,
+      "n_buzz": 12448,
+      "n_coda": 1635
+    },
+    {
+      "encounter_id": "1706_SW_60",
+      "enc_type": "SW",
+      "n_clicks": 3116,
+      "max_sim_whales": 5,
+      "med_sim_whales": 2.0,
+      "visual_best_n": NaN,
+      "n_hunt": 537,
+      "n_buzz": 696,
+      "n_coda": 309
+    },
+    {
+      "encounter_id": "1706_FKW_PKW_44",
+      "enc_type": "FKW_PKW",
+      "n_clicks": 7830,
+      "max_sim_whales": 5,
+      "med_sim_whales": 1.0,
+      "visual_best_n": NaN,
+      "n_hunt": 391,
+      "n_buzz": 4036,
+      "n_coda": 449
+    },
+    {
+      "encounter_id": "1706_SW_236",
+      "enc_type": "SW",
+      "n_clicks": 903,
+      "max_sim_whales": 5,
+      "med_sim_whales": 2.0,
+      "visual_best_n": NaN,
+      "n_hunt": 78,
+      "n_buzz": 55,
+      "n_coda": 261
+    },
+    {
+      "encounter_id": "1706_SW_41",
+      "enc_type": "SW",
+      "n_clicks": 1756,
+      "max_sim_whales": 4,
+      "med_sim_whales": 1.0,
+      "visual_best_n": NaN,
+      "n_hunt": 459,
+      "n_buzz": 96,
+      "n_coda": 171
+    },
+    {
+      "encounter_id": "1705_SW_98",
+      "enc_type": "SW",
+      "n_clicks": 3629,
+      "max_sim_whales": 4,
+      "med_sim_whales": 1.0,
+      "visual_best_n": NaN,
+      "n_hunt": 483,
+      "n_buzz": 12,
+      "n_coda": 37
+    }
+  ]
+}
